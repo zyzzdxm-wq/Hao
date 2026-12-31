@@ -2,13 +2,13 @@ name: X(Twitter)网页版去广告
 description: 移除网页版 X (Twitter) 广告。
 author: 奶思[https://github.com/fmz200]
 homepage: https://github.com/fmz200/wool_scripts
-icon: https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/X.png
+icon: https://raw.githubusercontent.com/zyzzdxm-wq/Hao/main/icons/X.png
 dns: {}
 scriptings:
 - http_response:
     name: X网页版去广告
     match: ^https?:\/\/x\.com\/i\/api\/graphql\/[^\/]+\/(HomeTimeline|HomeLatestTimeline|TweetDetail)
-    script_url: https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/X/X_ads.js
+    script_url: https://raw.githubusercontent.com/zyzzdxm-wq/Hao/main/scripts/X_ads.js
     body_required: true
 mitm:
   hostnames:
