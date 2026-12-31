@@ -1,32 +1,32 @@
 # 🌱muse ai
 # 核心
-DOMAIN-SUFFIX,muse.ai,台湾节点03
-DOMAIN-SUFFIX,meta.ai,台湾节点03
-DOMAIN-SUFFIX,metaaivm.com,台湾节点03
-DOMAIN-SUFFIX,museai.com,台湾节点03
+DOMAIN-SUFFIX,muse.ai,PROXY
+DOMAIN-SUFFIX,meta.ai,PROXY
+DOMAIN-SUFFIX,metaaivm.com,PROXY
+DOMAIN-SUFFIX,museai.com,PROXY
 
 # 产物、中继、图像生成
-DOMAIN-SUFFIX,ecto1.ai,台湾节点03
-DOMAIN-SUFFIX,ecto1usercontent.com,台湾节点03
-DOMAIN-SUFFIX,meta-agents-apps.workers.dev,台湾节点03
-DOMAIN,meta-ohttp-config-prod.fastly-edge.com,台湾节点03
-DOMAIN,meta-ohttp-relay-prod.fastly-edge.com,台湾节点03
-DOMAIN,imagine.meta.com,台湾节点03
+DOMAIN-SUFFIX,ecto1.ai,PROXY
+DOMAIN-SUFFIX,ecto1usercontent.com,PROXY
+DOMAIN-SUFFIX,meta-agents-apps.workers.dev,PROXY
+DOMAIN,meta-ohttp-config-prod.fastly-edge.com,PROXY
+DOMAIN,meta-ohttp-relay-prod.fastly-edge.com,PROXY
+DOMAIN,imagine.meta.com,PROXY
 
 # 实时语音、听写、Hatch 端点
-DOMAIN-SUFFIX,hatch.club,台湾节点03
-DOMAIN,node.hatch.one,台湾节点03
-DOMAIN,genai-hatch-realtime.facebook.com,台湾节点03
-DOMAIN,meta-ai-realtime.facebook.com,台湾节点03
-DOMAIN,shortwave.facebook.com,台湾节点03
-DOMAIN,ar-genai.graph.meta.com,台湾节点03
-DOMAIN-SUFFIX,ai.meta.com,台湾节点03
-DOMAIN-SUFFIX,aidemos.meta.com,台湾节点03
+DOMAIN-SUFFIX,hatch.club,PROXY
+DOMAIN,node.hatch.one,PROXY
+DOMAIN,genai-hatch-realtime.facebook.com,PROXY
+DOMAIN,meta-ai-realtime.facebook.com,PROXY
+DOMAIN,shortwave.facebook.com,PROXY
+DOMAIN,ar-genai.graph.meta.com,PROXY
+DOMAIN-SUFFIX,ai.meta.com,PROXY
+DOMAIN-SUFFIX,aidemos.meta.com,PROXY
 
-DOMAIN,ep7.facebook.com,台湾节点03
-DOMAIN-SUFFIX,cdninstagram.com,台湾节点03
+DOMAIN,ep7.facebook.com,PROXY
+DOMAIN-SUFFIX,cdninstagram.com,PROXY
 
 # 影响范围较大，确认需要时再加：
-DOMAIN-SUFFIX,meta.com,台湾节点03
-DOMAIN-SUFFIX,facebook.com,台湾节点03
-DOMAIN-SUFFIX,fbcdn.net,台湾节点03
+DOMAIN-SUFFIX,meta.com,PROXY
+DOMAIN-SUFFIX,facebook.com,PROXY
+DOMAIN-SUFFIX,fbcdn.net,PROXY
