@@ -1,0 +1,102 @@
+{
+  "name": "face icons",
+  "description": "by Orz-3",
+  "icons": [
+    {
+      "name": "Global",
+      "url": "https://raw.githubusercontent.com/zyzzdxm-wq/Hao/main/icons/face/Global.png"
+    },
+    {
+      "name": "China",
+      "url": "https://raw.githubusercontent.com/zyzzdxm-wq/Hao/main/icons/face/China.png"
+    },
+    {
+      "name": "Bilibili",
+      "url": "https://raw.githubusercontent.com/zyzzdxm-wq/Hao/main/icons/face/Bili.png"
+    },
+    {
+      "name": "YouTube",
+      "url": "https://raw.githubusercontent.com/zyzzdxm-wq/Hao/main/icons/face/YouTube.png"
+    },
+    {
+      "name": "Final",
+      "url": "https://raw.githubusercontent.com/zyzzdxm-wq/Hao/main/icons/face/Final.png"
+    },
+    {
+      "name": "Apple",
+      "url": "https://raw.githubusercontent.com/zyzzdxm-wq/Hao/main/icons/face/Apple.png"
+    },
+    {
+      "name": "Message",
+      "url": "https://raw.githubusercontent.com/zyzzdxm-wq/Hao/main/icons/face/Message.png"
+    },
+    {
+      "name": "Netflix",
+      "url": "https://raw.githubusercontent.com/zyzzdxm-wq/Hao/main/icons/face/Netflix.png"
+    },
+    {
+      "name": "Music",
+      "url": "https://raw.githubusercontent.com/zyzzdxm-wq/Hao/main/icons/face/Music.png"
+    },
+    {
+      "name": "Netease",
+      "url": "https://raw.githubusercontent.com/zyzzdxm-wq/Hao/main/icons/face/Netease.png"
+    },
+    {
+      "name": "Static",
+      "url": "https://raw.githubusercontent.com/zyzzdxm-wq/Hao/main/icons/face/Static.png"
+    },
+    {
+      "name": "Auto",
+      "url": "https://raw.githubusercontent.com/zyzzdxm-wq/Hao/main/icons/face/Auto.png"
+    },
+    {
+      "name": "Game",
+      "url": "https://raw.githubusercontent.com/zyzzdxm-wq/Hao/main/icons/face/Game.png"
+    },
+    {
+      "name": "Scholar",
+      "url": "https://raw.githubusercontent.com/zyzzdxm-wq/Hao/main/icons/face/Scholar.png"
+    },
+    {
+      "name": "HK",
+      "url": "https://raw.githubusercontent.com/zyzzdxm-wq/Hao/main/icons/face/HK.png"
+    },
+    {
+      "name": "MO",
+      "url": "https://raw.githubusercontent.com/zyzzdxm-wq/Hao/main/icons/face/MO.png"
+    },
+    {
+      "name": "TW",
+      "url": "https://raw.githubusercontent.com/zyzzdxm-wq/Hao/main/icons/face/TW.png"
+    },
+    {
+      "name": "CN",
+      "url": "https://raw.githubusercontent.com/zyzzdxm-wq/Hao/main/icons/face/CN.png"
+    },
+    {
+      "name": "UN",
+      "url": "https://raw.githubusercontent.com/zyzzdxm-wq/Hao/main/icons/face/UN.png"
+    },
+    {
+      "name": "UK",
+      "url": "https://raw.githubusercontent.com/zyzzdxm-wq/Hao/main/icons/face/UK.png"
+    },
+    {
+      "name": "US",
+      "url": "https://raw.githubusercontent.com/zyzzdxm-wq/Hao/main/icons/face/US.png"
+    },
+    {
+      "name": "JP",
+      "url": "https://raw.githubusercontent.com/zyzzdxm-wq/Hao/main/icons/face/JP.png"
+    },
+    {
+      "name": "KR",
+      "url": "https://raw.githubusercontent.com/zyzzdxm-wq/Hao/main/icons/face/KR.png"
+    },
+    {
+      "name": "SG",
+      "url": "https://raw.githubusercontent.com/zyzzdxm-wq/Hao/main/icons/face/SG.png"
+    }
+  ]
+}
