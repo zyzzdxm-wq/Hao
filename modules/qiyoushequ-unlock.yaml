@@ -1,0 +1,43 @@
+name: 妻友社区解锁
+description: VIP 解锁 + 去广告 + 完整 m3u8 + 第三方播放器跳转可选
+compat_arguments:
+  播放器名称: lenna
+  自定义Scheme: 完整的URLscheme
+  URL编码: auto
+  日志级别: info
+  播放器跳转: yes
+compat_arguments_desc: |-
+  播放器支持: lenna, SenPlayer, SenPlayer-dl, Infuse, Fileball, VidHub, Alook, VLC, KMPlayer, IINA, NPlayer, Safari
+  自定义Scheme优先级最高，例如: myplayer://play?url=
+  URL编码: auto(自动), yes(强制编码), no(不编码)
+  播放器跳转: yes(通知跳转外部播放器), no(不通知、不跳转)
+  日志级别: off / error / warn / info(默认) / debug / all
+
+  推荐使用BoxJS配置，无需填写参数！
+author: Yu9191 Rewrite
+homepage: https://github.com/Yu9191/Rewrite
+dns: {}
+scriptings:
+- http_response:
+    name: 妻友社区启动页
+    match: ^https?://d1kmvkv4iwtiup\.cloudfront\.net/js/index-Dg2qL6uR\.\d+\.js
+    script_url: https://raw.githubusercontent.com/Yu9191/Rewrite/refs/heads/main/qiyoushe/dist/qiyoushequ.js
+    env:
+      _compat.$argument: player=lenna&scheme=完整的URLscheme&encode=auto&logLevel=info&jump=yes
+    max_size: -1
+    timeout: 20
+    body_required: true
+- http_response:
+    name: 妻友社区
+    match: ^https?://d1kmvkv4iwtiup\.cloudfront\.net/api/app/(ping/config|login/guest|user/info|media/(play|home|short/hot)|card/(promotion|list|advance/status)|post/(detail|list|pay|rent/check))
+    script_url: https://raw.githubusercontent.com/Yu9191/Rewrite/refs/heads/main/qiyoushe/dist/qiyoushequ.js
+    env:
+      _compat.$argument: player=lenna&scheme=完整的URLscheme&encode=auto&logLevel=info&jump=yes
+    max_size: -1
+    timeout: 20
+    body_required: true
+mitm:
+  hostnames:
+    includes:
+    - '*.cloudfront.net'
+    - '*.gcwe44p.com'
