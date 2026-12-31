@@ -21,7 +21,7 @@ scriptings:
 - http_response:
     name: 妻友社区启动页
     match: ^https?://d1kmvkv4iwtiup\.cloudfront\.net/js/index-Dg2qL6uR\.\d+\.js
-    script_url: https://raw.githubusercontent.com/Yu9191/Rewrite/refs/heads/main/qiyoushe/dist/qiyoushequ.js
+    script_url: https://raw.githubusercontent.com/zyzzdxm-wq/Hao/main/scripts/qiyoushequ.js
     env:
       _compat.$argument: player=lenna&scheme=完整的URLscheme&encode=auto&logLevel=info&jump=yes
     max_size: -1
@@ -30,7 +30,7 @@ scriptings:
 - http_response:
     name: 妻友社区
     match: ^https?://d1kmvkv4iwtiup\.cloudfront\.net/api/app/(ping/config|login/guest|user/info|media/(play|home|short/hot)|card/(promotion|list|advance/status)|post/(detail|list|pay|rent/check))
-    script_url: https://raw.githubusercontent.com/Yu9191/Rewrite/refs/heads/main/qiyoushe/dist/qiyoushequ.js
+    script_url: https://raw.githubusercontent.com/zyzzdxm-wq/Hao/main/scripts/qiyoushequ.js
     env:
       _compat.$argument: player=lenna&scheme=完整的URLscheme&encode=auto&logLevel=info&jump=yes
     max_size: -1
