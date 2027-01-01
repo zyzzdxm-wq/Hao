@@ -27,6 +27,6 @@ DOMAIN,ep7.facebook.com,PROXY
 DOMAIN-SUFFIX,cdninstagram.com,PROXY
 
 # 影响范围较大，确认需要时再加：
-#DOMAIN-SUFFIX,meta.com,PROXY
-#DOMAIN-SUFFIX,facebook.com,PROXY
-#DOMAIN-SUFFIX,fbcdn.net,PROXY
+DOMAIN-SUFFIX,meta.com,PROXY
+DOMAIN-SUFFIX,facebook.com,PROXY
+DOMAIN-SUFFIX,fbcdn.net,PROXY
